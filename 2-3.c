@@ -74,17 +74,13 @@ double myMax(const double x, const double y){
     if (x > y){
         return x;
     }
-    else{
-        return y;
-    }
+    return y;
 }
 
 double myMin(const double x, const double y){
     if (x < y){
         return x;
     }
-    else{
-        return y;
-    }
+    return y;
 }
 
