@@ -38,19 +38,17 @@ double getCoef(const double x, const int i);
  */
 int main()
 {
-    double xbegin, xend, step, e;
-
     printf("Enter xbegin: \n");
-    xbegin = getDouble();
+    double xbegin = getDouble();
 
     printf("Enter xend: \n");
-    xend = getDouble();
+    double xend = getDouble();
 
     printf("Enter step: \n");
-    step = getDouble();
+    double step = getDouble();
 
     printf("Enter epsilon (e): \n");
-    e = getDouble();
+    double e = getDouble();
 
     printf("x\t\t Y\t\t S\n");
     printf("------------------------------------------\n");
@@ -74,7 +72,7 @@ double getSum(const double x, const double e)
     double result = a;
     int i = 1;
 
-    while (fabs(a) >= e)
+    while (fabs(getY(x)-result) >= e)
     {
         a *= getCoef(x, i);
         result += a;
